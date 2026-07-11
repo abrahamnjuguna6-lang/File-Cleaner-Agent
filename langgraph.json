@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "file_cleaner": "./agent/graph.py:build_graph"
+  },
+  "env": ".env"
+}
